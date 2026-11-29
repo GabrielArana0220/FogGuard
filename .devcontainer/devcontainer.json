@@ -1,0 +1,22 @@
+{
+  "name": "FogGuard Development",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/terraform:1": {
+      "version": "latest"
+    },
+    "ghcr.io/devcontainers/features/aws-cli:1": {
+      "version": "latest"
+    }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "HashiCorp.terraform",
+        "AmazonWebServices.aws-toolkit-vscode",
+        "ms-python.python"
+      ]
+    }
+  },
+  "postCreateCommand": "python -m pip install --user --upgrade pip ansible boto3 scikit-learn pandas numpy paho-mqtt streamlit plotly joblib"
+}
